@@ -1,0 +1,24 @@
+# Generated captures and Python bytecode are not source files.
+# Keep top-level runtime helpers local for now (not capture/scripts/).
+/scripts/
+
+/capture/output/
+/capture/outputs/
+/capture/**/output/
+/capture/**/outputs/
+/datasets/
+/output/
+/outputs/
+__pycache__/
+*.py[cod]
+
+# Keep generated imagery out of Git; explicitly allow curated sample images.
+*.png
+*.jpg
+*.jpeg
+*.exr
+*.npy
+*.npz
+!/samples/*.png
+!/samples/*.jpg
+!/samples/*.jpeg
